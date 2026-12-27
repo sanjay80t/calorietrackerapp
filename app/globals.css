@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Clouducate brand. Sky is for accents and for text on navy, never for text on white. */
+@theme {
+  --color-sky-brand: #4fc3f7;
+  --color-navy: #1a237e;
+  --color-red-brand: #e53935;
+}
+
+@theme inline {
+  --font-sans: var(--font-open-sans), "Segoe UI", Arial, sans-serif;
+  --font-heading: var(--font-montserrat), "Segoe UI", Arial, sans-serif;
+}
+
+/* Keyboard users can always see where they are. */
+:focus-visible {
+  outline: 3px solid var(--color-sky-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--color-navy);
+}

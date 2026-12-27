@@ -1,0 +1,54 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Build output
+dist/
+build/
+out/
+.next/
+coverage/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local database
+/data/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Browser tests
+/.e2e/
+/test-results/
+/playwright-report/
+
+# Local Claude Code settings
+.claude/*.local.*

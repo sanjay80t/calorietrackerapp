@@ -1,0 +1,8 @@
+# Never upload secrets or your local data.
+.env
+.env.*
+!.env.example
+data
+.e2e
+test-results
+playwright-report
